@@ -1,0 +1,72 @@
+/* Body and container */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background 0.5s ease;
+}
+
+.container {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Heading */
+#main-heading {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* Button styling */
+#button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: linear-gradient(145deg, #00ffcc, #008888);
+    color: #fff;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 255, 204, 0.4);
+}
+
+#button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 255, 204, 0.6);
+}
+
+/* Color name */
+#color-name {
+    margin-top: 25px;
+    font-size: 1.3rem;
+    color: #ffffff;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Responsive */
+@media screen and (max-width: 500px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    #main-heading {
+        font-size: 2rem;
+    }
+
+    #button {
+        font-size: 1rem;
+        padding: 12px 25px;
+    }
+
+    #color-name {
+        font-size: 1rem;
+    }
+}
